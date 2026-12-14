@@ -34,7 +34,7 @@ We plan to keep call history off by default, store provider keys in the operatin
 
 ## Contributing
 
-Have an example of a moment when you lost your place on a call? [Open an issue](https://github.com/brightdesk-ai/brightcalls-desktop/issues/new) with a fictional conversation and the one cue you would have wanted. Please leave out real transcripts, customer details, API keys and proprietary playbooks.
+Have an example of a moment when you lost your place on a call? [Open an issue](https://github.com/brightdesk-ai/BrightCalls/issues/new) with a fictional conversation and the one cue you would have wanted. Please leave out real transcripts, customer details, API keys and proprietary playbooks.
 
 See [Contributing](CONTRIBUTING.md) for scope and [Security](SECURITY.md) for private reporting.
 
